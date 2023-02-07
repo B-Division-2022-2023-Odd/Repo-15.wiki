@@ -64,3 +64,15 @@ NOW
                  = 0.1878 kg - cm
 
 ### THEREFORE THE RPM OF MOTOR IS 1000 
+
+#BATTERY SIZING:
+  Number of DC motor used = 1
+  Load current used = 250mA
+  Fos= 1.2
+  Required adapter is =250*1.2 = 300mA @ 12V =1A
+   1. Voltage rating =12.
+   2.Current rating = 250.
+  After applying Fos as 1.2
+   1.Voltage rating = 12.
+   2.Current rating =300.
+###THEREFORE FOR OUR COURSE PROJECT WE ARE USING 12V,1A ADAPTER.
